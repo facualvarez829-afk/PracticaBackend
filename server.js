@@ -2,7 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import morgan from 'morgan';
 import 'dotenv/config';
-import { conectarDB } from './database/db';
+import { conectarDB } from './database/db.js';
 
 const app = express();
 const PORT = process.env.PORT || 3000;
