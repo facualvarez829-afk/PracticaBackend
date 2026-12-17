@@ -15,12 +15,9 @@ app.get('/api/saludo', (req, res) => {
     res.json({ mensaje: `Conexión establecida con éxito`})
 })
 
-app.listen(PORT, () => {
-    console.log(`Servidor activo en el puerto ${PORT}`)
-})
-
 conectarDB();
 
 app.listen(PORT, () => {
     console.log(`Servidor activo en el puerto ${PORT}`)
 })
+
